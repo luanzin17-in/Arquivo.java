@@ -1,0 +1,17 @@
+public static void rotacionar(int[] v, int tam, int k) {
+    k = k % tam;
+
+    if (k < 0) {
+        k = k + tam; 
+    }
+
+    for (int i = 0; i < k; i++) {
+        int primeiro = v[0];
+
+        for (int j = 0; j < tam - 1; j++) {
+            v[j] = v[j + 1];
+        }
+
+        v[tam - 1] = primeiro; 
+    }
+}
